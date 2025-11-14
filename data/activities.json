@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titulo": "Trabalho de Engenharia de Software",
+    "disciplina": "Engenharia de Software",
+    "descricao": "Desenvolver um documento de requisitos para um sistema de biblioteca",
+    "data_entrega": "25/12/2024",
+    "criado_por": "Professor Demo",
+    "arquivo": null
+  },
+  {
+    "id": 2,
+    "titulo": "Projeto em C",
+    "disciplina": "Programação em C",
+    "descricao": "Implementar um sistema de cadastro de alunos em C",
+    "data_entrega": "30/12/2024",
+    "criado_por": "Professor Demo",
+    "arquivo": null
+  }
+]

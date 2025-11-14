@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "codigo": "T01",
+    "disciplina": "Engenharia de Software",
+    "professor": "Professor Demo",
+    "alunos": [
+      "aluno@unip.local",
+      "igor.gabriel@unip.local"
+    ]
+  },
+  {
+    "id": 2,
+    "codigo": "T02",
+    "disciplina": "Programação em C",
+    "professor": "Professor Demo",
+    "alunos": [
+      "kleber.lopes@unip.local"
+    ]
+  },
+  {
+    "id": 3,
+    "codigo": "T03",
+    "disciplina": "Banco de Dados",
+    "professor": "Professor Demo",
+    "alunos": [
+      "aluno@unip.local",
+      "igor.gabriel@unip.local",
+      "kleber.lopes@unip.local"
+    ]
+  }
+]

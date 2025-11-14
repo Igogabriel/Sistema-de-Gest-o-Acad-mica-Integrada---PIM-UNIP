@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "code": "ESW",
+    "name": "Engenharia de Software",
+    "questoes": [
+      {
+        "pergunta": "Qual é o principal objetivo da Engenharia de Software?",
+        "opcoes": [
+          "Desenvolver software de qualidade de maneira sistemática e controlada",
+          "Criar hardware para computadores",
+          "Reparar computadores com defeito",
+          "Vender softwares no mercado"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "O que é um requisito funcional?",
+        "opcoes": [
+          "Uma funcionalidade que o sistema deve executar",
+          "Um requisito de desempenho do sistema",
+          "Uma característica de segurança",
+          "Uma restrição de hardware"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "O que é UML?",
+        "opcoes": [
+          "Linguagem de modelagem unificada para visualizar o design de sistemas",
+          "Linguagem de programação para web",
+          "Metodologia de desenvolvimento ágil",
+          "Ferramenta de teste de software"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "C_PROG",
+    "name": "Programação em C",
+    "questoes": [
+      {
+        "pergunta": "O que é a linguagem de programação C?",
+        "opcoes": [
+          "Linguagem de programação estruturada de propósito geral",
+          "Linguagem de marcação para web",
+          "Linguagem de banco de dados",
+          "Linguagem para desenvolvimento mobile"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Para que serve o comando 'printf' em C?",
+        "opcoes": [
+          "Exibir dados na tela",
+          "Ler dados do teclado",
+          "Declarar variáveis",
+          "Fazer operações matemáticas"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "BDA",
+    "name": "Banco de Dados",
+    "questoes": [
+      {
+        "pergunta": "O que é SQL?",
+        "opcoes": [
+          "Linguagem para gerenciar bancos de dados relacionais",
+          "Sistema operacional",
+          "Linguagem de programação",
+          "Ferramenta de design"
+        ],
+        "resposta": 0
+      }
+    ]
+  }
+]

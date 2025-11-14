@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nome": "Aluno Demo",
+    "email": "aluno@unip.local",
+    "np1": 7.5,
+    "np2": 8.0,
+    "pim": 9.0,
+    "turma": "T01"
+  },
+  {
+    "id": 2,
+    "nome": "Igor Gabriel",
+    "email": "igor.gabriel@unip.local",
+    "np1": 8.0,
+    "np2": 8.0,
+    "pim": 10.0,
+    "turma": "T01"
+  },
+  {
+    "id": 3,
+    "nome": "Kleber Lopes",
+    "email": "kleber.lopes@unip.local",
+    "np1": 6.5,
+    "np2": 7.0,
+    "pim": 8.0,
+    "turma": "T02"
+  }
+]
